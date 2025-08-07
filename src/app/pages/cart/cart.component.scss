@@ -1,0 +1,46 @@
+.example-card {
+  max-width: 250px;
+  min-height: 400px;
+  background-color: white;
+  min-width: 250px;
+}
+mat-card img {
+  height: 200px;
+  width: 100%;
+  display: block;
+}
+.list-gio-hang{
+  width: 1500px;
+  display: flex;
+  justify-content: center;
+}
+.nut-them-xoa{
+  display: flex;
+  align-items: center;
+}
+.tong-tien{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.nut-thanh-toan {
+  background-color: #05ee11;
+  color: #191919;
+  font-size: large;
+  font-weight: bold;
+  height: 60px;
+  width: 500px;
+  border-radius: 8px;
+}
+.nut-thanh-toan:hover {
+  background-color: green;
+}
+
+.khung-card-gio-hang{
+  width: 70%;
+  display: flex;
+  flex-wrap: wrap;
+  gap:1rem;
+
+}

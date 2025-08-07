@@ -1,0 +1,30 @@
+<mat-card class="example-card" appearance="outlined">
+  <mat-card-header>
+    <div mat-card-avatar class="example-header-image"></div>
+  </mat-card-header>
+  <img mat-card-image src="{{product.image}}" alt="Photo of a Shiba Inu">
+  <mat-card-content>
+    <p>
+    {{product.name}}
+    </p>
+  </mat-card-content>
+  <mat-card-content>
+    <p>
+     Dine in: {{product.priceDineIn}}
+    </p>
+  </mat-card-content>
+  <mat-card-content>
+    <p>
+      Dine in Tan Son Nhat: {{product.priceTanSonNhat}}
+    </p>
+  </mat-card-content>
+  <mat-card-content>
+    <p>
+      Delivery: {{product.priceDelivery}}
+    </p>
+  </mat-card-content>
+  <mat-card-actions>
+    <button mat-button (click)="addtoCart(product.id)" >Thêm</button>
+    <button mat-button (click)="navigateToDetail(product.id)">Xem Chi Tiêt</button>
+  </mat-card-actions>
+</mat-card>

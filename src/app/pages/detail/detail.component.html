@@ -1,0 +1,23 @@
+<div class="container">
+  <div class="nua-trai-container">
+    <img mat-card-image src="{{this.productDetails.image}}" alt="Photo of a Shiba Inu">
+  </div>
+
+  <div class="nua-phai-container">
+    <mat-card class="example-card" appearance="outlined">
+      <mat-card-title>{{this.productDetails.name}}</mat-card-title>
+
+        <p>
+          Những món ăn có thể chia sẻ cùng bạn bè
+        </p>
+
+        <mat-card-subtitle>Dine in: {{this.productDetails.priceDineIn}}</mat-card-subtitle>
+      <mat-card-subtitle>Dine in Tan Son Nhat: {{this.productDetails.priceTanSonNhat}}</mat-card-subtitle>
+      <mat-card-subtitle>Delivery: {{this.productDetails.priceDelivery}}</mat-card-subtitle>
+      <mat-card-actions>
+        <button mat-button (click)="addtoCart(this.productDetails.id)" >Thêm vào giỏ hàng</button>
+      </mat-card-actions>
+    </mat-card>
+  </div>
+</div>
+

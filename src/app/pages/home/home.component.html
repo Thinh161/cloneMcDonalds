@@ -1,0 +1,12 @@
+<div class="home-main">
+<div class="hinh-o-home"><img src="https://mcdonalds.vn/uploads/2018/banner-slider/1600x504-2.png"  class="img-responsive" alt=""></div>
+<h1 class="chu-ga-ran">Gà Rán</h1>
+
+  <div class="layout-list-card">
+    <div class="khung-card">
+    @for (item of productHome;track item.id ){
+      <app-card [product]="item"></app-card>
+    }
+    </div>
+  </div>
+</div>

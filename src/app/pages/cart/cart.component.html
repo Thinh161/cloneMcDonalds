@@ -1,0 +1,40 @@
+
+<div class="list-gio-hang">
+  <div class="khung-card-gio-hang">
+@for (itemCart of this.productService.cartList; track itemCart.id){
+  <mat-card class="example-card" appearance="outlined">
+    <mat-card-header>
+      <div mat-card-avatar class="example-header-image"></div>
+    </mat-card-header>
+    <img mat-card-image src="{{itemCart.image}}">
+    <mat-card-content>
+      <p>
+        {{itemCart.name}}
+      </p>
+    </mat-card-content>
+    <mat-card-content>
+      <p>
+        Giá tiền {{itemCart.priceDelivery}}
+      </p>
+    </mat-card-content>
+    <div class ="nut-them-xoa">
+    <button mat-button (click)="addtoCart(itemCart.id)" >+</button>
+    <p>{{itemCart.quantity}}</p>
+
+    <button mat-button (click)="trutoCart(itemCart.id)">-</button>
+    </div>
+    <mat-card-content>
+      <p>
+        Thành tiền: {{tinhThanhTien(itemCart)}}
+      </p>
+    </mat-card-content>
+  </mat-card>
+}
+</div>
+</div>
+<div class="tong-tien">
+  <h1>Tổng tiền: {{tinhTongTien()}}</h1>
+  <button class="nut-thanh-toan">
+    Thanh toán
+  </button>
+</div>

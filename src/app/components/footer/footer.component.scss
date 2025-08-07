@@ -1,0 +1,85 @@
+.footer {
+  color: white;
+  text-align: center;
+  height: 250px;
+  font-size: 14px;
+}
+.nua-tren-footer{
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  .khung-giua-nua-tren{
+    width: 1100px;
+    height: 100%;
+    float: left;
+    .line{
+      height: 1px;
+      width: 100%;
+      background-color: #cccccc;
+    }
+    .khung-ghi-chu{
+      width: 1099px;
+      height: 99%;
+      display: flex;
+      align-items: end;
+      .khung-1{
+        width: 25%;
+        height: 100%;
+        line-height: 25px;
+      }
+      .khung-2{
+        width: 25%;
+        height: 100%;
+        line-height: 25px;
+      }
+      .khung-3{
+        width: 25%;
+        height: 100%;
+        line-height: 25px;
+      }
+      .khung-4{
+        width: 25%;
+        height: 100%;
+        line-height: 25px;
+
+      }
+      .parent {
+        font-weight: bold;
+        color: #444444;
+
+      }
+
+    }
+
+  }
+}
+.nua-duoi-footer{
+  background-color:#191919;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  font-size: 16px;
+  align-items: center;
+  padding-left: 800px;
+}
+.footer a {
+  text-decoration: none;
+  color: #444444;
+}
+.khung-ghi-chu li{
+  list-style: none;
+  display: flex;
+}
+.footer .flags {
+  width: 32px;
+  height: auto;
+  float: left;
+  margin: 10px 10px 0 0;
+}
+
+.footer .social {
+  width: 40px;
+  height: auto;
+  float: left;
+  margin: 10px 10px 0 0;
+}

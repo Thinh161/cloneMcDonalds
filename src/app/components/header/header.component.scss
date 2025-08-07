@@ -1,0 +1,97 @@
+.header{
+  height: 120px;
+  width: 100%;
+  background-color: #191919;
+  display: flex;
+}
+
+.mc-logo{
+  height: 110px;
+  width: 110px;
+  margin: 0 40px 0 20px;
+}
+.nua-trai-header{
+  height: 100%;
+  width: 60%;
+  display: flex;
+  margin-left: 13%;
+}
+
+.menu-home{
+  display: flex;
+}
+
+.menu-home li{
+  padding: 45px 35px 70px 0;
+  list-style: none;
+  margin: 0 10px 0 0;
+}
+
+.menu-home a{
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+.menu-home a:hover{
+  color: #F1C82C;
+  text-decoration: none;
+}
+
+.nua-phai-header{
+  height: 100%;
+  width: 30%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.theader-button {
+
+  display: flex;
+  gap: 10px;
+
+}
+
+
+
+.location {
+  background-color: #bd0017;
+  border-radius: 999px;
+  width: 160px;
+  height:50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-decoration: none;
+  font-family: 'OpenSans-light', sans-serif;
+  font-size: 14px;
+  position: relative;
+  padding: 0 8px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.location img {
+  width: 40px;
+  height: 40px;
+  margin-right: 8px;
+}
+
+.location div {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.location span {
+  color:#ffc836;
+
+}
+
+.shopping-icon{
+  color: white;
+  font-size: 50px;
+  width: 50px;
+  height: 50px;
+}

@@ -1,0 +1,32 @@
+.home-main{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100vw;
+
+}
+.chu-ga-ran{
+  font-size: 30px;
+  color: #888888;
+  font-family: 'OpenSans-Light', serif;
+  margin-right: 1000px;
+  font-weight: lighter;
+}
+
+.img-responsive{
+  width: 100%;
+}
+
+.layout-list-card{
+  width: 1500px;
+  display: flex;
+  justify-content: center;
+
+  .khung-card{
+    width: 70%;
+    display: flex;
+    flex-wrap: wrap;
+    gap:1rem;
+
+  }
+}

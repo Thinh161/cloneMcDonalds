@@ -1,0 +1,23 @@
+.example-card {
+  max-width: 250px;
+  min-height: 500px;
+  border: none;
+  background-color: white;
+}
+.example-card:hover{
+
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.example-header-image {
+  background-image: url('https://material.angular.dev/assets/img/examples/shiba1.jpg');
+  background-size: cover;
+}
+
+mat-card img {
+  height: 200px;
+  width: 100%;
+  display: block;
+}
+
+
